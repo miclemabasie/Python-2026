@@ -1,0 +1,1 @@
+{"dogs": 8, "cats": 2, "snake": 1}
